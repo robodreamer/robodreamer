@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hyungju Andy Park (`robodreamer`)
+# Andy Park
 
 **Robotics & Physical AI · Whole-Body Control · Reinforcement Learning · Manipulation**
 
@@ -43,7 +43,7 @@ whoami:
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/MuJoCo-1B1F23?style=flat-square" alt="MuJoCo" />
+  <img src="https://img.shields.io/badge/MuJoCo-1B1F23?style=flat-square&logo=mujoco&logoColor=white" alt="MuJoCo" />
   <img src="https://img.shields.io/badge/Pinocchio-1B1F23?style=flat-square" alt="Pinocchio" />
   <img src="https://img.shields.io/badge/CasADi-1B1F23?style=flat-square" alt="CasADi" />
   <img src="https://img.shields.io/badge/NVIDIA%20Warp-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA Warp" />
